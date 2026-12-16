@@ -1,54 +1,54 @@
-<img src="./assets/header.svg" width="100%" alt="Daniel Espasa · Arquitecto de software en Valencia" />
+<img src="./assets/header.png" width="100%" alt="Daniel Espasa · Arquitecto de software. Un programador entre terminales Linux, monitores y servidores." />
 
-Soy **arquitecto de software**. Trabajo con **agentes de IA** y gestiono **infraestructura en Linux**. Aquí comparto las decisiones que tomo al construir y mantener mis proyectos.
+Trabajo con **agentes de IA**, diseño **arquitecturas de software** y gestiono **infraestructura en Linux**. Aquí van cuatro proyectos y las decisiones técnicas que hay detrás.
 
 ---
 
 <img align="left" src="./assets/terminal.svg" width="42" height="42" alt="" />
 
-**[Termy](https://github.com/daespasa/termy)** · IA aplicada<br><sub>@daespasa · Fijado</sub>
+**[Termy](https://github.com/daespasa/termy)** · Terminal con IA<br><sub>@daespasa · Fijado</sub>
 
-Cada vez que cambiaba de proyecto, tenía que recordar qué cuenta de Codex usar, qué comandos había ejecutado y qué le había pedido al agente.
+Cada vez que cambiaba de proyecto, tenía que recordar qué cuenta de Codex usar y qué instrucciones había dado a cada agente. Acabé construyendo mi propia terminal.
 
-Por eso creé **Termy**. Ahora abro el proyecto y tengo a mano sus agentes, sus instrucciones y su historial de terminal.
+En **Termy**, cada proyecto tiene sus agentes, su historial y sus flujos de trabajo. Rust gestiona los procesos locales y Tauri integra la terminal con Linux, macOS y Windows.
 
-[Descargar Termy](https://github.com/daespasa/termy/releases/latest) · [Ver el código en Rust](https://github.com/daespasa/termy/tree/main/src-tauri/src)
-
----
-
-<img align="left" src="./assets/office.svg" width="42" height="42" alt="" />
-
-**[Agent Office](https://github.com/daespasa/agent-office)** · Arquitectura de IA<br><sub>@daespasa · En diseño</sub>
-
-¿Qué verías si cada proyecto tuviera una sala y cada agente, un escritorio?
-
-Estoy diseñando una oficina virtual donde se vea quién trabaja en cada tarea y qué decisiones esperan mi aprobación. En el diseño, el modelo propone una acción y un proceso independiente comprueba los permisos antes de ejecutarla.
-
-[Propuesta en español](https://github.com/daespasa/agent-office/blob/main/README.es.md) · [Arquitectura](https://github.com/daespasa/agent-office/blob/main/docs/architecture.md)
+[Descargar Termy](https://github.com/daespasa/termy/releases/latest) · [Código en Rust](https://github.com/daespasa/termy/tree/main/src-tauri/src)
 
 ---
 
-<img align="left" src="./assets/server.svg" width="42" height="42" alt="" />
+<img align="left" src="./assets/handheld.svg" width="42" height="42" alt="" />
 
-**[Jellyfin](https://github.com/daespasa/jellyfin-telegram-notifier)** · Linux e infraestructura<br><sub>@daespasa · Autoalojamiento</sub>
+**[Lockemon](https://github.com/daespasa/lockemon)** · Android y emulación<br><sub>@daespasa · Kotlin · mGBA</sub>
 
-Un escaneo de Jellyfin puede cambiar la fecha de miles de películas. Si usas esa fecha para detectar novedades, Telegram acaba anunciando la colección entera.
+Quería jugar un Nuzlocke con amigos sin tener que mandar una captura de pantalla cada vez que perdía un Pokémon.
 
-Mi solución fue guardar el identificador de cada título anunciado en un volumen de Docker. Así puedo reiniciar el contenedor sin que el bot repita los avisos.
+Integré un emulador en Android y escribí un lector de partidas en Kotlin. Al guardar, la app extrae el equipo, las bajas y las medallas. El servidor distribuye los cambios al resto de la sala en tiempo real.
 
-[Ver cómo desplegarlo con Docker Compose](https://github.com/daespasa/jellyfin-telegram-notifier#readme)
+[Sincronización](https://github.com/daespasa/lockemon#arquitectura) · [Servidor con Docker](https://github.com/daespasa/lockemon/tree/main/deploy)
 
 ---
 
 <img align="left" src="./assets/sound.svg" width="42" height="42" alt="" />
 
-**[Gramola](https://github.com/daespasa/bingo-musical)** · Sistemas en tiempo real<br><sub>@daespasa · Arquitectura de software</sub>
+**[Gramola](https://github.com/daespasa/bingo-musical)** · Tiempo real<br><sub>@daespasa · WebSockets · Redis</sub>
 
 ¿Qué tienen en común un bingo musical y un concurso de preguntas? En Gramola, casi todo salvo las reglas.
 
 Los cinco modos de juego comparten las salas, el audio sincronizado y la puntuación. Para añadir un sexto, basta con implementar y registrar un `GameModeHandler`.
 
-[Decisiones de diseño](https://github.com/daespasa/bingo-musical/blob/main/DECISIONS.md)
+[Decisiones de diseño](https://github.com/daespasa/bingo-musical/blob/main/DECISIONS.md) · [Arquitectura](https://github.com/daespasa/bingo-musical#arquitectura)
+
+---
+
+<img align="left" src="./assets/lab.svg" width="42" height="42" alt="" />
+
+**[Polymarket AI Lab](https://github.com/daespasa/trading-bot)** · ML<br><sub>@daespasa · Python · LightGBM</sub>
+
+¿Cómo sé si un modelo predice algo útil o si, sin querer, le he enseñado el futuro?
+
+Monté un laboratorio que recoge datos de mercado por WebSocket, entrena modelos con datos del pasado y los evalúa en periodos posteriores. Las operaciones son simuladas e incluyen costes de ejecución.
+
+[Metodología de validación](https://github.com/daespasa/trading-bot/blob/main/docs/ML_METHODOLOGY.md) · [Arquitectura](https://github.com/daespasa/trading-bot#architecture)
 
 ---
 
