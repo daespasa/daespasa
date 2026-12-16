@@ -1,56 +1,55 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Daniel Espasa — Full-stack developer" />
-</p>
+<img src="./assets/header.svg" width="100%" alt="Daniel Espasa · Arquitecto de software en Valencia" />
 
-<p align="center">
-  <a href="https://github.com/daespasa?tab=repositories"><img src="https://img.shields.io/badge/PROYECTOS-VER%20REPOSITORIOS-D97757?style=for-the-badge&labelColor=2B2624" alt="Ver repositorios" /></a>
-  <img src="https://img.shields.io/badge/VALENCIA-SPAIN-E9B872?style=for-the-badge&labelColor=2B2624" alt="Valencia, Spain" />
-  <img src="https://img.shields.io/badge/FOCUS-PRODUCTOS%20WEB-5F8D7D?style=for-the-badge&labelColor=2B2624" alt="Foco: productos web" />
-</p>
+Soy **arquitecto de software**. Trabajo con **agentes de IA** y gestiono **infraestructura en Linux**. Aquí comparto las decisiones que tomo al construir y mantener mis proyectos.
 
-## Hola, soy Daniel 👋
+---
 
-Desarrollador **full-stack** con mentalidad de producto. Me gusta convertir ideas en aplicaciones completas: una experiencia clara en el frontend, reglas sólidas en el backend y una base técnica que se pueda mantener cuando el proyecto crece.
+<img align="left" src="./assets/terminal.svg" width="42" height="42" alt="" />
 
-Ahora mismo estoy especialmente centrado en **TypeScript**, experiencias multijugador en tiempo real, APIs bien diseñadas y aplicaciones autoalojables.
+**[Termy](https://github.com/daespasa/termy)** · IA aplicada<br><sub>@daespasa · Fijado</sub>
 
-> Construyo software que se entiende al usarlo y también al abrir el repositorio.
+Cada vez que cambiaba de proyecto, tenía que recordar qué cuenta de Codex usar, qué comandos había ejecutado y qué le había pedido al agente.
 
-## Proyectos destacados
+Por eso creé **Termy**. Ahora abro el proyecto y tengo a mano sus agentes, sus instrucciones y su historial de terminal.
 
-| Proyecto | Qué resuelve | Stack |
-| :-- | :-- | :-- |
-| [**Gramola**](https://github.com/daespasa/bingo-musical) | Plataforma autoalojada de juegos musicales multijugador en tiempo real, con cinco modos, audio sincronizado y PWA. | Next.js · NestJS · Socket.IO · PostgreSQL · Redis |
-| [**Cercanías API**](https://github.com/daespasa/cercanias-api) | API REST para consultar horarios, rutas y paradas de Renfe a partir de datos GTFS oficiales. | Python · FastAPI · Pandas · Pytest |
-| [**Secret Santa**](https://github.com/daespasa/secret_santa) | Aplicación web para organizar grupos de amigo invisible con autenticación y envío de invitaciones. | Express · Prisma · EJS · Tailwind CSS |
-| [**Birth Game**](https://github.com/daespasa/birth-game) | Experiencia web interactiva construida con React, animaciones y una interfaz responsive. | React · Vite · Framer Motion |
+[Descargar Termy](https://github.com/daespasa/termy/releases/latest) · [Ver el código en Rust](https://github.com/daespasa/termy/tree/main/src-tauri/src)
 
-## Herramientas que uso
+---
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-2B2624?style=flat-square&logo=typescript&logoColor=E9B872" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-2B2624?style=flat-square&logo=nextdotjs&logoColor=FFF8F0" alt="Next.js" />
-  <img src="https://img.shields.io/badge/NestJS-2B2624?style=flat-square&logo=nestjs&logoColor=D97757" alt="NestJS" />
-  <img src="https://img.shields.io/badge/React-2B2624?style=flat-square&logo=react&logoColor=7FC8D6" alt="React" />
-  <img src="https://img.shields.io/badge/Python-2B2624?style=flat-square&logo=python&logoColor=E9B872" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-2B2624?style=flat-square&logo=fastapi&logoColor=5FBA9D" alt="FastAPI" />
-</p>
+<img align="left" src="./assets/office.svg" width="42" height="42" alt="" />
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-2B2624?style=flat-square&logo=postgresql&logoColor=9BB7D4" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-2B2624?style=flat-square&logo=redis&logoColor=D97757" alt="Redis" />
-  <img src="https://img.shields.io/badge/Prisma-2B2624?style=flat-square&logo=prisma&logoColor=FFF8F0" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Docker-2B2624?style=flat-square&logo=docker&logoColor=74B9E7" alt="Docker" />
-  <img src="https://img.shields.io/badge/Playwright-2B2624?style=flat-square&logo=playwright&logoColor=8BC98B" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-2B2624?style=flat-square&logo=tailwindcss&logoColor=7FC8D6" alt="Tailwind CSS" />
-</p>
+**[Agent Office](https://github.com/daespasa/agent-office)** · Arquitectura de IA<br><sub>@daespasa · En diseño</sub>
 
-## Cómo trabajo
+¿Qué verías si cada proyecto tuviera una sala y cada agente, un escritorio?
 
-- **Producto antes que adorno:** empiezo por el problema, los flujos y las personas que van a usarlo.
-- **Calidad verificable:** tests, tipos estrictos, CI y documentación que acompaña al código.
-- **Sistemas completos:** frontend, APIs, datos, tiempo real, despliegue y observabilidad como partes del mismo producto.
+Estoy diseñando una oficina virtual donde se vea quién trabaja en cada tarea y qué decisiones esperan mi aprobación. En el diseño, el modelo propone una acción y un proceso independiente comprueba los permisos antes de ejecutarla.
 
-<p align="center">
-  <sub>Siempre aprendiendo, construyendo y dejando el código un poco mejor de lo que lo encontré.</sub>
-</p>
+[Propuesta en español](https://github.com/daespasa/agent-office/blob/main/README.es.md) · [Arquitectura](https://github.com/daespasa/agent-office/blob/main/docs/architecture.md)
+
+---
+
+<img align="left" src="./assets/server.svg" width="42" height="42" alt="" />
+
+**[Jellyfin](https://github.com/daespasa/jellyfin-telegram-notifier)** · Linux e infraestructura<br><sub>@daespasa · Autoalojamiento</sub>
+
+Un escaneo de Jellyfin puede cambiar la fecha de miles de películas. Si usas esa fecha para detectar novedades, Telegram acaba anunciando la colección entera.
+
+Mi solución fue guardar el identificador de cada título anunciado en un volumen de Docker. Así puedo reiniciar el contenedor sin que el bot repita los avisos.
+
+[Ver cómo desplegarlo con Docker Compose](https://github.com/daespasa/jellyfin-telegram-notifier#readme)
+
+---
+
+<img align="left" src="./assets/sound.svg" width="42" height="42" alt="" />
+
+**[Gramola](https://github.com/daespasa/bingo-musical)** · Sistemas en tiempo real<br><sub>@daespasa · Arquitectura de software</sub>
+
+¿Qué tienen en común un bingo musical y un concurso de preguntas? En Gramola, casi todo salvo las reglas.
+
+Los cinco modos de juego comparten las salas, el audio sincronizado y la puntuación. Para añadir un sexto, basta con implementar y registrar un `GameModeHandler`.
+
+[Decisiones de diseño](https://github.com/daespasa/bingo-musical/blob/main/DECISIONS.md)
+
+---
+
+[Todos mis repositorios](https://github.com/daespasa?tab=repositories)
