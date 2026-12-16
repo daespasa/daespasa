@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="22" viewBox="0 0 880 22">
+  <style>
+    .trace {stroke:#5f859e;opacity:.52}
+    .spark {fill:#26869c}
+    .moon {fill:#bb6927}
+    @media(prefers-color-scheme:dark) {
+      .trace {stroke:#567d98}
+      .spark {fill:#91d6ed}
+      .moon {fill:#ffc386}
+    }
+    @media(prefers-reduced-motion:no-preference) {
+      .glint {animation:glint 6s ease-in-out infinite}
+      @keyframes glint {50%{opacity:.35}}
+    }
+  </style>
+  <g fill="none" stroke-width="1.25" class="trace">
+    <path d="M0 11H338l6-6h36l6 6h18m72 0h18l6 6h36l6-6H880"/>
+    <path d="M315 16h26l5-5h10M565 6h-26l-5 5h-10"/>
+  </g>
+  <g class="spark"><circle cx="356" cy="11" r="2"/><circle cx="524" cy="11" r="2"/></g>
+  <path class="moon" d="M444 2a9.3 9.3 0 1 0 5 14 8.6 8.6 0 0 1-5-14Z"/>
+  <g class="spark glint">
+    <path d="M420 4q0 7 6 7-6 0-6 7 0-7-6-7 6 0 6-7M461 6q0 5 5 5-5 0-5 5 0-5-5-5 5 0 5-5"/>
+    <circle cx="448" cy="6" r="1.5"/>
+  </g>
+</svg>
