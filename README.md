@@ -1,4 +1,7 @@
-<img src="./assets/header.png" width="100%" alt="Daniel Espasa · Arquitecto de software. Acuarela nocturna de un escritorio con una terminal, un monitor de código y servidores bajo la luz de la luna." />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.png">
+  <img src="./assets/nocturno.webp" width="100%" alt="Daniel Espasa · Arquitecto de software. Acuarela de un escritorio con una terminal Linux, servidores y una taza de café junto a la ventana bajo la lluvia.">
+</picture>
 
 Trabajo con **agentes de IA**, diseño **arquitecturas de software** y gestiono **infraestructura en Linux**. Aquí van cuatro proyectos y las decisiones técnicas que hay detrás.
 
